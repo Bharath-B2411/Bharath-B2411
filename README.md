@@ -24,21 +24,13 @@
  <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="28" /> 💫 About Me
 
 🎓 Final-Year B.E. Computer Science & Engineering (AI & ML) Student
-
 💻 Aspiring Software Test Automation Engineer
-
 ⚙️ Learning Java, Selenium WebDriver & SQL
-
 🤖 Interested in Artificial Intelligence and Machine Learning
-
 🚀 Building Practical Projects and Real-World Applications
-
 🔍 Focused on Software Quality, Test Automation & Problem Solving
-
 📚 Continuously Learning and Improving Technical Skills
-
 🎯 Long-Term Vision: Grow into a Technology Leader and Entrepreneur
-
 ---
 
 ## 🤝 Connect With Me
