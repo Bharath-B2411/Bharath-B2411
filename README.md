@@ -1,52 +1,23 @@
-<p align="center">
-  <img src="https://github.com/demartini/demartini/blob/master/code.gif">
-</p>
+# Hi, I'm Bharath B 👋
 
-<h1 align="center"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey! I'm Bharath.</h1>
-<h3 align="center">🚀 Aspiring Future Innovator | AI Enthusiast | Problem Solver</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Vaanga+Project+Pannalaama+😍;Learning+Something+New+Everyday;Future+Innovator+💻" />
-</p>
-
-<h3><a href="https://github.com/xrkffgg/xrkffgg/blob/master/quotations.md"> # if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
-
-
----
-
-
-
-<a href="https://www.buymeacoffee.com/abhisheknaiidu" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" width="150" ></a>
-
----
-
-
-💫 About Me
+### Aspiring Software Test Automation Engineer | AI & ML Enthusiast
 
 🎓 Final-Year B.E. Computer Science & Engineering (AI & ML) Student
 
-💻 Aspiring Software Test Automation Engineer
-
-⚙️ Learning Java, Selenium WebDriver & SQL
-
-🤖 Interested in Artificial Intelligence and Machine Learning
-
-🚀 Building Practical Projects and Real-World Applications
-
-🔍 Focused on Software Quality, Test Automation & Problem Solving
-
-📚 Continuously Learning and Improving Technical Skills
-
-🎯 Long-Term Vision: Grow into a Technology Leader and Entrepreneur
+I'm passionate about software development, test automation, and artificial intelligence. I enjoy building practical applications, exploring new technologies, and continuously improving my technical skills.
 
 ---
 
-## 🤝 Connect With Me
+## 👨‍💻 About Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Bharath-B2411)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharath-b-644810314/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/zen_xmash)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:bharathb200524@gmail.com)
+- 🎓 Final-Year Computer Science & Engineering (AI & ML) Student
+- 💻 Aspiring Software Test Automation Engineer
+- ⚙️ Currently learning Java, Selenium WebDriver and SQL
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🚀 Building practical projects and real-world applications
+- 🔍 Interested in Software Quality Assurance and Automation Testing
+- 📚 Committed to continuous learning and technical growth
+- 🎯 Long-term goal: Become a technology leader and entrepreneur
 
 ---
 
@@ -63,59 +34,50 @@
 
 ---
 
-# 📌 Current Projects
+## 🚀 Projects
 
-✨ Career Path Recommender System  
-✨ MedScan AI – Medical Report Analyzer  
-✨ AI Powered Public Grievance System  
-✨ Online Book Store in Java  
-✨ AI Code Generator 
+| Project | Description |
+|---|---|
+| **FuturePathX** | AI-powered Career Recommendation System |
+| **MedScan AI** | Medical Report Analyzer |
+| **AI Public Grievance System** | AI-powered Public Grievance Management |
+| **Online Book Store** | Java-based application |
+| **AI Code Generator** | AI-based code generation project |
 
 ---
 
-# 📊 GitHub Stats
+## 📂 HCLTech Assignments
+
+A dedicated repository containing my technical assignments and practice exercises.
+
+[![HCLTech Assignments](https://img.shields.io/badge/View_HCLTech_Assignments-0071C5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bharath-B2411/HCLTech-Assignments)
+
+---
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Bharath-B2411)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharath-b-644810314/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/zen_xmash)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:bharathb200524@gmail.com)
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Bharath-B2411&show_icons=true&theme=tokyonight" height="180em"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Bharath-B2411&theme=tokyonight" height="180em"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Bharath-B2411&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bharath-B2411&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
-
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Bharath-B2411&theme=algolia&row=1&column=6"/>
+  <b>Learn • Build • Test • Improve</b>
+  <br>
+  <sub>Building skills today for better engineering tomorrow.</sub>
 </p>
 
----
-
-# 📈 Contribution Graph
-
-[![Bharath's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Bharath-B2411&theme=tokyo-night)](https://github.com/Bharath-B2411)
-
----
-
-# ✨ Developer Quote
-
-> “Code. Learn. Build. Repeat.” 🚀
-
----
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Bharath-B2411&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="views" />
+  <img src="https://komarev.com/ghpvc/?username=Bharath-B2411&label=Profile%20Views&color=0071C5&style=flat-square" />
 </p>
-
-<h3 align="center">⭐ Thanks for visiting my profile ⭐</h3>
-
-<hr>
-<h3 align="center">Random Dev Quote::</h3>
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote" />
-</p>
-
-## 🎵 Spotify status
-
-<a href="https://spotify-widget.jvillegasd.com/?opened">
-  <img src="https://spotify-widget.jvillegasd.com/" width="460" height="240" alt="Now Playing">
-</a>
