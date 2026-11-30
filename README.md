@@ -21,7 +21,7 @@
 ---
 
 
- <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="28" /> 💫 About Me
+💫 About Me
 
 🎓 Final-Year B.E. Computer Science & Engineering (AI & ML) Student
 
