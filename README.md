@@ -25,7 +25,7 @@
 
 🎓 AIML Student  
 💻 Passionate about Automation Testing
-🤖 Interested in AI & Machine Learning Projects  
+🤖 Interested in AI & Machine Learning Projects
 🚀 Currently Building Real World Projects  
 📚 Always learning new technologies  
 🔥 Goal: Become a top Software Engineer & Become CEO 
