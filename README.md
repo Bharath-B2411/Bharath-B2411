@@ -24,7 +24,7 @@
  <img src="https://emojis.slackmojis.com/emojis/images/1621024394/39092/cat-roll.gif?1621024394" width="28" /> 💫 About Me
 
 🎓 AIML Student  
-💻 Passionate about Full Stack Development  
+💻 Passionate about Automation Testing
 🤖 Interested in AI & Machine Learning Projects  
 🚀 Currently Building Real World Projects  
 📚 Always learning new technologies  
