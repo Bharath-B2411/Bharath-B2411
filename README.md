@@ -41,27 +41,12 @@
 
 ---
 
-# 🌐 Connect With Me
+## 🤝 Connect With Me
 
-<p align="left">
-
-<a href="https://github.com/Bharath-B2411" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=github" height="45" />
-</a>
-
-<a href="https://www.linkedin.com/in/bharath-b-644810314/" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=linkedin" height="45" />
-</a>
-
-<a href="https://instagram.com/zen_xmash" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=instagram" height="45" />
-</a>
-
-<a href="mailto:bharathb200524@gmail.com">
-<img align="center" src="https://skillicons.dev/icons?i=gmail" height="45" />
-</a>
-
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Bharath-B2411)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bharath-b-644810314/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/zen_xmash)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:bharathb200524@gmail.com)
 
 ---
 
